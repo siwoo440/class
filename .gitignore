@@ -1,0 +1,71 @@
+# 유니티 프로젝트 표준 gitignore
+# 최신 원본: https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+# 자동 생성 캐시 및 빌드 폴더 제외
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# 용량이 크고 민감할 수 있는 메모리 캡처 폴더 제외
+/[Mm]emoryCaptures/
+
+# 녹화 파일 폴더 제외
+/[Rr]ecordings/
+
+# 에셋스토어 툴 플러그인 제외 (필요 시 주석 해제)
+# /[Aa]ssets/AssetStoreTools*
+
+# 젯브레인 라이더 플러그인 자동 생성 파일 제외
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# 비주얼 스튜디오 캐시 폴더 제외
+.vs/
+
+# 그래들 캐시 폴더 제외
+.gradle/
+
+# 자동 생성 솔루션 및 프로젝트 파일 제외
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 유니티 자동 생성 메타 파일 제외
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# 크래시 리포트 생성 파일 제외
+sysinfo.txt
+
+# 빌드 결과물 제외
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# 크래시리틱스 생성 파일 제외
+crashlytics-build.properties
+
+# 패킹된 어드레서블 데이터 제외
+/[Aa]ssets/[Aa]ddressableAssetsData/*/*.bin*
+
+# 안드로이드 스트리밍 에셋 임시 파일 제외
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
